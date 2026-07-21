@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Social Media App</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f9; margin: 0; padding: 20px; color: #333; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .post { border-bottom: 1px solid #ddd; padding: 15px 0; }
+        textarea, input, select { width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background: #007bff; color: white; border: none; padding: 8px 12px; cursor: pointer; border-radius: 4px; }
+        button:hover { background: #0056b3; }
+        .user-box { background: #e9ecef; padding: 10px; margin-bottom: 15px; border-radius: 4px; }
+        .comments { margin-top: 10px; padding-left: 15px; border-left: 2px solid #007bff; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Mini Social Media Platform</h2>
+        
+        <!-- User Profile Switcher -->
+        <div class="user-box">
+            <label><strong>Acting as User:</strong></label>
+            <select id="userSelect" onchange="switchUser()">
+                <option value="1">alice</option>
+                <option value="2">bob</option>
+            </select>
+            <p id="profileInfo"></p>
+        </div>
+
+        <!-- Create Post Section -->
+        <div>
+            <h3>Create Post</h3>
+            <textarea id="postContent" placeholder="What's on your mind?"></textarea>
+            <button onclick="createPost()">Post</button>
+        </div>
+
+        <hr>
+
+        <!-- Feed Section -->
+        <h3>Feed</h3>
+        <div id="feed"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
